@@ -2,7 +2,7 @@
 
 A work journal for long-running agents. SQLite-backed MCP server with session tracking, event logging, and FTS5 search — so agents working across multiple context windows can recall decisions, search past events, and track their own progress.
 
-[![M8ven Live Monitored](https://m8ven.ai/badge/mcp/whimsicalitylabs-whimsicality-db-14jklr)](https://m8ven.ai/mcp/whimsicalitylabs-whimsicality-db-14jklr
+[![M8ven Live Monitored](https://m8ven.ai/badge/mcp/whimsicalitylabs-whimsicality-db-14jklr)](https://m8ven.ai/mcp/whimsicalitylabs-whimsicality-db-14jklr)
 
 ## Why this exists
 
